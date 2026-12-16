@@ -36,6 +36,14 @@ RYONVEX ENGINE ya dispone de una base funcional que incluye:
 
 **Importante:** estas funcionalidades siguen evolucionando. El motor todavía no está preparado para utilizarse como producto comercial.
 
+## Diario de desarrollo y HOLBORN
+
+**16 de diciembre de 2026 — Nueva actualización.**
+
+HOLBORN es nuestro proyecto de videojuego original de mundo abierto ambientado en el Londres de 1888, desarrollado sobre RYONVEX ENGINE. El proyecto sigue en fase experimental.
+
+- **[Leer el diario de desarrollo del 16/12/2026](DEVLOG/2026-12-16-holborn.md)** — avances, estado de validación, investigación histórica y próximos objetivos.
+
 ## Objetivos de desarrollo
 
 Las principales prioridades actuales son:
